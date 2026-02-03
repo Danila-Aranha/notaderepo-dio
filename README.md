@@ -9,6 +9,7 @@ Repo para teste Git/Github - DIO
 Projeto desenvolvido para a faculdade.
 
 Tecnologias:
+- Python
 - HTML
 - CSS
 - JavaScript
